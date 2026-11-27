@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "979820120422",
+    "restype": "watchface",
+    "name": "真正的奶龙图标bao",
+    "description": "真正的奶龙图标\n基于chaos创作\n记得先去安装chaos\n本作基于知名IP奶龙创作，相关素材归原权利方所有与astrobox，小米等厂商无关，如有侵权请联系删除，作者及时处理",
+    "preview": [
+      "media/retouch_2026112719305637.jpg",
+      "media/Chaos-Shot-20261127-02.png",
+      "media/Chaos-Shot-20261127-01.png"
+    ],
+    "icon": "media/retouch_2026112720004438.jpg",
+    "cover": "media/850e4f85e9c04cba82b3ea324b5c8c12.jpeg",
+    "author": [
+      {
+        "name": "18850970078",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/chaos-iconpack-p67-nailong.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "979820260926"
+        }
+      ]
+    }
+  }
+}
